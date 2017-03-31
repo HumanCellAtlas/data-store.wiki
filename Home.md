@@ -10,4 +10,8 @@ Email Brian for access to the [google drive folder](https://drive.google.com/dri
 
 ## Implementation Details
 
-* [Cloud Capability Matrix]()
+* [Cloud Capability Matrix](https://docs.google.com/spreadsheets/d/1o68KGHK2kElEDfBoMRCGbL-hCJHhfYFhBzCx3U1Yyms/edit)
+
+## Weekly Blue Box Call Notes
+
+* [Notes](https://docs.google.com/document/d/193u4w_gQzWNy1OK442KRApKF7hncckowvkNWGGCVRO4/edit#)
