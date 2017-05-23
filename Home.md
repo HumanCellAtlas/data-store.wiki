@@ -1,8 +1,8 @@
-Welcome to the DCC wiki!
+Welcome to the HCA Data Store wiki! See also the [HCA Data Coordination Platform wiki](https://github.com/HumanCellAtlas/wiki/wiki).
 
 ## Google Drive
 
-Email Brian for access to the [google drive folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k)
+Email one of the team members for access to the [Google Drive folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k).
 
 ## Functional Specs
 
@@ -15,3 +15,7 @@ Email Brian for access to the [google drive folder](https://drive.google.com/dri
 ## Weekly Blue Box Call Notes
 
 * [Notes](https://docs.google.com/document/d/193u4w_gQzWNy1OK442KRApKF7hncckowvkNWGGCVRO4/edit#)
+
+## Slack Chat
+
+* https://humancellatlas.slack.com/messages/data-store - email one of the project members for access to the Slack server.
