@@ -1,8 +1,8 @@
 Welcome to the HCA Data Store wiki! See also the [HCA Data Coordination Platform wiki](https://github.com/HumanCellAtlas/wiki/wiki).
 
-The Data Store will provide a multi-site cloud-based storage system for all Human Cell Atlas data, including raw data, metadata, and certain forms of derived data from vetted secondary analysis pipelines.
+The HCA Data Store will provide a multi-site cloud-based storage system for all Human Cell Atlas data, including raw data, metadata, and certain forms of derived data from vetted secondary analysis pipelines.
 
-One of the key goals of the platform is to ensure simple, open, and direct access to Human Cell Atlas data. For that reason, all data in the Data Store will be open to the public, and replicated across multiple cloud providers. Researchers will be able to access data directly through the Data Store’s Consumer API, or through tertiary portals providing query interfaces, visualization tools, and other forms of data access. Data will be submitted to the Data Store only through the Data Ingestion Service.
+One of the key goals of the platform is to ensure simple and open access to Human Cell Atlas data. For that reason, all data in the Data Store will be open to the public, and replicated across multiple cloud providers. Researchers will be able to access data directly through the Data Store’s Consumer API, or through Tertiary Portals providing query interfaces, visualization tools, and other forms of data access. Data will be submitted to the Data Store only through the Ingestion Service.
 
 ## Google Drive
 
@@ -25,6 +25,6 @@ Project documents are available at [Google Drive folder](https://drive.google.co
 
 ## Weekly Meetings
 
-* Data Store weekly meeting: Friday 8amPDT/11amEDT/4pmBST/5pmCEST
+* **Data Store weekly meeting:** Friday 8amPDT/11amEDT/4pmBST/5pmCEST
 * [Meeting notes](https://docs.google.com/document/d/193u4w_gQzWNy1OK442KRApKF7hncckowvkNWGGCVRO4/edit#)
 * Post a message on Slack to request an invite.
