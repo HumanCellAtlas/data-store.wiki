@@ -13,4 +13,4 @@ We work in 2-week sprints
 * We have a longer standup meeting at mid-sprint (each sprint is 2-weeks, so the Monday of the second week) to make sure we're tracking to our goals.
 
 # Tools
-* We use Github issues and projects. It will make development totally open, which is one of our goals for DCP.
+* We use Github issues and projects. See https://github.com/orgs/HumanCellAtlas/projects
