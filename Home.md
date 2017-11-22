@@ -4,6 +4,10 @@ The HCA Data Store will provide a multi-site cloud-based storage system for all 
 
 One of the key goals of the platform is to ensure simple and open access to Human Cell Atlas data. For that reason, all data in the Data Store will be open to the public, and replicated across multiple cloud providers. Researchers will be able to access data directly through the Data Store’s Consumer API, or through Tertiary Portals providing query interfaces, visualization tools, and other forms of data access. Data will be submitted to the Data Store only through the Ingestion Service.
 
+## Getting started
+
+* Read our [Engineering Onboarding Documentation](https://github.com/HumanCellAtlas/wiki/wiki/Engineering-Onboarding)
+
 ## Google Drive
 
 Project documents are available at [Google Drive folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k). Post a message on Slack to request write access.
