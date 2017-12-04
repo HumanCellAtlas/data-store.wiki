@@ -21,6 +21,8 @@ Project documents are available at [Google Drive folder](https://drive.google.co
 ## Implementation Details
 
 * [Cloud Capability Matrix](https://docs.google.com/spreadsheets/d/1o68KGHK2kElEDfBoMRCGbL-hCJHhfYFhBzCx3U1Yyms/edit)
+* [Indexing, Search and Event Notification for Multiple Metadata Schema Versions](https://docs.google.com/a/ucsc.edu/document/d/1w3sqMcC7xj0I71oyKnaE2IV-mC32FPQxMpWyMePom98/edit?usp=sharing)
+* [Reindexing](https://docs.google.com/document/d/1qZhI7xrhfnSA5-npgsvfJPpBPgPCd3NNCldCgv4C-6I/edit?usp=sharing)
 
 ## Slack Chat
 
