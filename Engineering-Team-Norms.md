@@ -4,7 +4,7 @@ Here's some basics about how we agree to work together:
 * We will strive for 24 hour review turnarounds during the work week for pull requests
 * We will have 2-week sprints and use Github Project boards to manage our tickets. See [Sprints and Standups](https://github.com/HumanCellAtlas/data-store/wiki/Sprints-and-Standups).
 
-## Pull Requests
+## Pull Requests & Code Reviews
 
 1. Before asking for a review on a PR, make sure that it is all green. You may ask for a preliminary review of a work in progress. If you do so, make sure the PR title starts with `[WIP]`. When reviewing a work in progress, don't approve the PR, either reject it or make comments.
 
