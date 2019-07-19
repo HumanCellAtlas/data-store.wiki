@@ -26,7 +26,7 @@ Project documents are available at [Google Drive folder](https://drive.google.co
 
 ## Slack Chat
 
-* https://humancellatlas.slack.com/messages/data-store - go to http://join-slack.humancellatlas.org/ to get access to HCA Slack.
+* https://humancellatlas.slack.com/messages/data-store - go to https://join-hca-slack.data.humancellatlas.org/ to get access to HCA Slack.
 * Join the #data-store Slack channel
 
 ## Weekly Meetings
